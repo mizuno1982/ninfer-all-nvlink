@@ -1,0 +1,19 @@
+NInfer All NVLink qualification
+Copyright 2026 the ninfer-all-nvlink contributors
+
+This product includes software developed as an overlay for NInfer
+(https://github.com/iamwavecut/ninfer-all), which is licensed under the
+Apache License, Version 2.0. The overlay is distributed under the same
+license; see LICENSE.
+
+The files under src/core/nvlink_mesh.h, src/core/nvlink_mesh.cpp and
+tests/test_nvlink_mesh.cpp are new work that follows the NInfer
+repository's structure, naming and documentation conventions, and the
+patch in ninfer-all-nvlink.patch carries the overlay onto an NInfer
+checkout.
+
+The NVLink qualification follows the approach of the sibling engine
+https://github.com/tuxKOH/ninfer-v100xN, which established that an
+active NVLink mesh does not traverse the host IOMMU and qualifies that
+exception from the links' own remote PCI endpoints. That project is
+licensed under the Apache License, Version 2.0 as well.
